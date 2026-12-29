@@ -34,7 +34,8 @@ The analysis was performed using a sample dataset of 15 employee records.
 
 ## Dashboard
 
-![HR Analytics Dashboard(1)](HR_Analytics_Dashboard(1).png)
+![HR Analytics Dashboard](HR_Analytics_Dashboard.png)
+
 
 ## Project Files
 - `Python_Practice_Example_4_HR_Analytics.ipynb` — Python analysis notebook.
